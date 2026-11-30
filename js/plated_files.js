@@ -728,7 +728,6 @@ finished.
 			}
 			else
 			{
-				flag=true;
 				var af=f.split(path.sep);
 				for(var i=0;i<as.length;i++)
 				{
